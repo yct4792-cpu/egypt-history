@@ -1,0 +1,9 @@
+1|穆罕默德·纳吉布|Mohamed Naguib|mil|1953-06-18~1954-11-14|1901|1984|首任总统。与纳赛尔争权失败，被解职并长期软禁。|The first president. He lost the struggle with Nasser, was removed and kept under house arrest.
+2|贾迈勒·阿卜杜勒·纳赛尔|Gamal Abdel Nasser|asu|1956-06-23~1970-09-28|1918|1970|1954年起实际掌权，1956年当选总统，任内病逝。|Effective leader from 1954, elected president in 1956, died in office.
+3|安瓦尔·萨达特|Anwar Sadat|asu|1970-10-15~1981-10-06|1918|1981|十月战争与埃以和约，1981年遇刺。1978年起另组民族民主党。|The October War and peace with Israel; assassinated in 1981. He founded the NDP in 1978.
+|苏菲·阿布·塔利布（代理）|Sufi Abu Taleb|ndp|1981-10-06~1981-10-14|1925|2008|议长代行总统职权八天。|The speaker acted as president for eight days.
+4|胡斯尼·穆巴拉克|Hosni Mubarak|ndp|1981-10-14~2011-02-11|1928|2020|任期近三十年，2011年抗议中下台。|Nearly thirty years in office; stepped down amid the 2011 protests.
+|穆罕默德·侯赛因·坦塔维（军委）|Mohamed Hussein Tantawi|mil|2011-02-11~2012-06-30|1935|2021|武装部队最高委员会主席，过渡期国家元首。|Head of the Supreme Council of the Armed Forces during the transition.
+5|穆罕默德·穆尔西|Mohamed Morsi|fjp|2012-06-30~2013-07-03|1951|2019|首位自由选举产生的总统，一年后被军方罢黜，2019年在庭审中去世。|The first freely elected president, removed by the army a year later; died in court in 2019.
+|阿德利·曼苏尔（临时）|Adly Mansour|ind|2013-07-04~2014-06-08|1945||最高宪法法院院长出任临时总统。|The chief justice served as interim president.
+6|阿卜杜勒-法塔赫·塞西|Abdel Fattah el-Sisi|ind|2014-06-08~|1954||2014年当选，2018、2023年连任。2026年10月表示任期将在2030年结束。|Elected in 2014, re-elected in 2018 and 2023; said in October 2026 that he will end in 2030.

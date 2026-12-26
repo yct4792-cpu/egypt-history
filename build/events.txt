@@ -1,0 +1,169 @@
+-7000||paleo|3|Nabta Playa|纳布塔普拉雅的立石|Standing stones at Nabta Playa|撒哈拉南部的牧民竖立石圈和石柱，可能与观测季节有关（年代与用途仍在研究）。|Herders in the southern Sahara set up stone circles, perhaps to mark seasons; dating and purpose are still studied.
+-5200||naqada|5|Faiyum|法尤姆早期农耕|Early farming in the Faiyum|法尤姆湖畔出现种植大麦、小麦和储粮坑的聚落。|Villages by the lake grew barley and wheat and stored grain in pits.
+-3500||naqada|0|Hierakonpolis|希拉孔波利斯兴起|Rise of Hierakonpolis|上埃及出现大型城镇、神庙场所和精英墓地。|A large town with a shrine and elite cemetery grew in Upper Egypt.
+-3250||naqada|3|Abydos|最早的象形文字|Earliest hieroglyphs|阿拜多斯墓葬出土带符号的小标签，是埃及最早的文字证据之一。|Small inscribed tags from Abydos are among Egypt's earliest writing.
+-3100||early|0|Memphis|上下埃及统一|Unification of Egypt|南方国王控制三角洲，建立统一国家，定都孟斐斯。传统上归功于美尼斯，考古上多指纳尔迈。|A southern king took the Delta and founded one state with Memphis as capital; tradition credits Menes, archaeology points to Narmer.
+-2650||d3|4|Saqqara|阶梯金字塔建成|The Step Pyramid|伊姆霍特普为左塞尔王设计六层石造金字塔。|Imhotep designed a six-tier stone pyramid for Djoser.
+-2560||d4|4|Giza|胡夫大金字塔|The Great Pyramid|高约146米，约四千年里是世界最高的人造建筑。|About 146 m high, the tallest structure made by people for nearly four thousand years.
+-2540||d4|3|Giza|狮身人面像|The Great Sphinx|用原地石灰岩雕成，一般认为是哈夫拉时期。|Carved from the bedrock, usually dated to Khafre.
+-2350||d5|2|Saqqara|《金字塔铭文》|The Pyramid Texts|乌纳斯墓室刻满咒文，是现存最早的成套宗教文献之一。|Spells carved in the tomb of Unas, among the oldest religious texts.
+-2200||d6|5||尼罗河低水位与饥荒|Low floods and famine|气候变干使泛滥减弱，加剧古王国瓦解。|A drier climate weakened the floods and helped bring the Old Kingdom down.
+-2181||fip|0||古王国瓦解|The Old Kingdom breaks up|地方州长各自为政，进入第一中间期。|Governors went their own way and the First Intermediate Period began.
+-2055||d11|0|Thebes|底比斯重新统一埃及|Thebes reunites Egypt|孟图霍特普二世击败北方政权。|Mentuhotep II defeated the northern line.
+-1985||d12|0||第十二王朝建立|The 12th Dynasty begins|阿蒙涅姆赫特一世登位，迁都伊塔威。|Amenemhat I took power and moved the capital to Itj-tawy.
+-1900||d12|3||《辛努赫的故事》|The Tale of Sinuhe|古埃及文学名作，讲一位官员逃亡异乡又荣归故里。|A classic tale of an official who flees abroad and finally comes home.
+-1860||d12|1||努比亚要塞群|Fortresses in Nubia|辛努塞尔特三世在第二瀑布一带建要塞，控制黄金与贸易。|Senusret III fortified the Second Cataract to control gold and trade.
+-1700||d13|0||政权碎裂|The state fragments|国王更迭频繁，三角洲出现独立王系。|Kings changed fast and a separate Delta line appeared.
+-1650||hyksos|0|Avaris|喜克索斯掌控北方|The Hyksos take the north|西亚裔统治者以阿瓦里斯为都。|Rulers of Levantine origin reigned from Avaris.
+-1600||hyksos|4||战车与新武器传入|Chariots and new weapons|马拉战车、复合弓改变了埃及的战争方式。|Horse chariots and the composite bow changed Egyptian warfare.
+-1550||d18|1|Avaris|驱逐喜克索斯|The Hyksos expelled|雅赫摩斯一世攻下阿瓦里斯，追击至巴勒斯坦南部。|Ahmose I took Avaris and pursued into southern Palestine.
+-1470||d18|6|Thebes|蓬特远航|The voyage to Punt|哈特谢普苏特派船队带回没药树、乌木和黄金。|Hatshepsut's fleet brought back myrrh trees, ebony and gold.
+-1457||d18|1|Megiddo|米吉多战役|Battle of Megiddo|图特摩斯三世击败迦南联军，是最早有详细记录的战役之一。|Thutmose III beat a Canaanite coalition in one of the earliest recorded battles.
+-1350||d18|6|Amarna|阿玛尔纳书信|The Amarna Letters|埃及与巴比伦、赫梯、米坦尼等国往来的泥板书信。|Clay tablets of diplomacy with Babylon, the Hittites, Mitanni and others.
+-1346||d18|2|Amarna|阿吞改革与迁都|The Aten revolution|阿赫那吞建新都，独尊太阳圆盘，关闭或冷落旧神庙。|Akhenaten built a new city for the sun disc and sidelined the old temples.
+-1332||d18|2|Thebes|恢复旧宗教|The old gods restored|图坦卡蒙发布复兴碑，重开神庙。|Tutankhamun's decree reopened the temples.
+-1274||d19|1|Kadesh|卡迭石之战|Battle of Kadesh|拉美西斯二世与赫梯大军对阵，双方都未取得决定性胜利。|Ramesses II fought the Hittites; neither side won decisively.
+-1259||d19|6||埃及与赫梯和约|Treaty with the Hittites|双方约定互不侵犯、互相援助，两种文字版本都有传世。|Non-aggression and mutual aid, surviving in both languages.
+-1250||d19|3|Abu Simbel|阿布辛贝神庙|Abu Simbel|在努比亚开凿的岩窟神庙，门前四尊巨像。|Rock temples in Nubia with four colossal seated figures.
+-1208||d19|1||麦伦普塔赫胜利碑|Merneptah's victory stela|记录战胜利比亚人，碑文中出现“以色列”。|Records victory over Libyans and names Israel.
+-1177||d20|1||击退海上民族|The Sea Peoples repelled|拉美西斯三世在陆上和三角洲水域击败入侵者。|Ramesses III defeated invaders on land and in the Delta waters.
+-1157||d20|5|Thebes|王陵工匠罢工|The tomb workers' strike|口粮拖欠，工匠停工请愿，是有记载的最早罢工之一。|Unpaid rations led workers to stop work, an early recorded strike.
+-1110||d20|0|Thebes|帝王谷盗墓审判|Tomb-robbery trials|官方审理盗墓团伙，留下详细供词。|Court records of gangs who robbed royal tombs.
+-1069||d21|0|Tanis|新王国结束|The New Kingdom ends|北方塔尼斯与南方阿蒙祭司分治。|Tanis ruled the north, the priests of Amun the south.
+-925||d22|1||舍顺克远征巴勒斯坦|Shoshenq's campaign|卡纳克浮雕列出被征服的城镇。|A Karnak relief lists the towns taken.
+-728||d25|1|Memphis|皮耶征服埃及|Piye conquers Egypt|库施国王北上攻下孟斐斯。|The Kushite king came north and took Memphis.
+-671||d25|1|Memphis|亚述攻占孟斐斯|Assyria takes Memphis|以撒哈顿击败塔哈尔卡。|Esarhaddon defeated Taharqa.
+-663||d26|1|Thebes|亚述洗劫底比斯|The sack of Thebes|亚述巴尼拔军队攻入底比斯。|Ashurbanipal's army plundered Thebes.
+-620||d26|6|Sais|瑙克拉提斯通商城|Naukratis for Greek traders|三角洲出现希腊商人聚居地。|A Greek trading town grew in the Delta.
+-600||d26|5||尼科开凿运河|Necho's canal|从尼罗河支流通向红海的工程。|A canal from a Nile branch toward the Red Sea.
+-525||d27|1|Pelusium|波斯征服埃及|Persia conquers Egypt|冈比西斯在佩鲁西乌姆击败埃及军队。|Cambyses beat the Egyptians at Pelusium.
+-460||d27|1||伊纳罗斯起义|Revolt of Inaros|利比亚裔首领联合雅典反抗波斯，最终失败。|Inaros rose with Athenian help and was eventually crushed.
+-404||d30|0||埃及恢复独立|Independence regained|阿米尔泰乌斯赶走波斯人。|Amyrtaeus threw off Persian rule.
+-343||d31|1||波斯再度征服|Persia returns|内克塔内布二世南逃。|Nectanebo II fled south.
+-332||alex|1|Memphis|亚历山大进入埃及|Alexander arrives|波斯总督投降，埃及人欢迎。|The Persian satrap surrendered without a fight.
+-331||alex|0|Alexandria|亚历山大里亚建城|Alexandria founded|地中海边的新港口，后来成为希腊化世界的大都会。|A new harbour city that became a great metropolis.
+-331||alex|2|Siwa|锡瓦神谕|The oracle of Siwa|亚历山大前往沙漠神庙，被称为阿蒙之子。|In the desert shrine Alexander was hailed as son of Amun.
+-305||ptol|0|Alexandria|托勒密称王|Ptolemy takes the crown|托勒密王朝正式开始。|The Ptolemaic monarchy formally began.
+-290||ptol|3|Alexandria|图书馆与学院|The Library and Museum|收藏大量书卷，吸引各地学者。|A vast book collection drew scholars from everywhere.
+-280||ptol|4|Alexandria|法罗斯灯塔|The Pharos lighthouse|古代世界七大奇迹之一。|One of the Seven Wonders of the ancient world.
+-250||ptol|2|Alexandria|《七十士译本》|The Septuagint|希伯来经典译成希腊语，传说在托勒密二世时开始。|Hebrew scripture put into Greek, by tradition from Ptolemy II's time.
+-240||ptol|4|Alexandria|埃拉托色尼测地球周长|Eratosthenes measures the Earth|用正午日影推算地球大小，结果相当接近。|Noon shadows gave a remarkably close size for the Earth.
+-217||ptol|1||拉菲亚战役|Battle of Raphia|托勒密四世击败塞琉古，埃及本土士兵立功。|Ptolemy IV beat the Seleucids, using native Egyptian troops.
+-196||ptol|3|Rosetta|罗塞塔石碑法令|The Rosetta Stone decree|同一法令用圣书体、世俗体和希腊文刻写。|One decree in hieroglyphic, Demotic and Greek.
+-48||ptol|1|Alexandria|凯撒到亚历山大里亚|Caesar in Alexandria|卷入王室内战，支持克利奥帕特拉。|He entered the royal civil war on Cleopatra's side.
+-31||ptol|1||亚克兴海战|Battle of Actium|屋大维击败安东尼与克利奥帕特拉（战场在希腊西岸）。|Octavian beat Antony and Cleopatra off western Greece.
+-30||roman|0|Alexandria|埃及并入罗马|Egypt becomes Roman|安东尼与克利奥帕特拉自杀，法老时代结束。|Antony and Cleopatra died; the age of the pharaohs was over.
+40||roman|2|Alexandria|基督教传入（传统说法）|Christianity arrives (by tradition)|科普特教会尊圣马可为创立者。|The Coptic church honours St Mark as its founder.
+115|117|roman|1|Alexandria|犹太人起义|The Jewish revolt|大规模冲突后，埃及犹太社区受重创。|A great uprising left Egypt's Jewish community devastated.
+150||roman|4|Alexandria|托勒密的天文与地理|Ptolemy the astronomer|《天文学大成》《地理学》影响千年。|His Almagest and Geography shaped science for a millennium.
+270||roman|2||圣安东尼隐修|St Antony in the desert|基督教隐修运动在埃及兴起。|Christian monasticism took root in Egypt.
+303||roman|2||大迫害|The Great Persecution|科普特历以284年为“殉道者纪元”元年。|The Coptic calendar counts its Era of Martyrs from 284.
+325||roman|2|Alexandria|亚历山大里亚与尼西亚会议|Alexandria and Nicaea|亚历山大里亚的阿里乌之争促成第一次大公会议。|The Arius dispute in Alexandria led to the first ecumenical council.
+391||roman|2|Alexandria|塞拉皮斯神庙被毁|The Serapeum destroyed|异教崇拜被禁，冲突中神庙遭毁。|With pagan worship banned, the great temple was destroyed.
+394||roman|3|Philae|最后的圣书体铭文|The last hieroglyphic inscription|刻于菲莱神庙，此后圣书体逐渐无人能读。|Cut at Philae; soon nobody could read the script.
+415||byz|3|Alexandria|希帕提娅遇害|Death of Hypatia|女数学家、哲学家被暴民杀害。|The woman mathematician and philosopher was killed by a mob.
+451||byz|2||卡尔西顿会议分裂|The split at Chalcedon|多数埃及基督徒不接受决议，形成科普特正教会。|Most Egyptian Christians rejected it, forming the Coptic Orthodox Church.
+541||byz|5|Pelusium|查士丁尼瘟疫|The Plague of Justinian|鼠疫最早在佩鲁西乌姆见于记载。|The plague was first recorded at Pelusium.
+619||byz|1|Alexandria|萨珊波斯占领|Persian occupation|629年前后撤走。|The Persians left around 629.
+640||byz|1||阿拉伯军队进入埃及|The Arabs enter Egypt|阿慕尔率军从西奈进入。|Amr led his army in across Sinai.
+641||caliph|0|Fustat|福斯塔特建城|Fustat founded|首座清真寺落成，新行政中心。|A first mosque and a new seat of government.
+706||caliph|3||阿拉伯语成为公文语言|Arabic for official business|取代希腊语和科普特语文书。|It replaced Greek and Coptic in the offices.
+861||caliph|4|Cairo|劳达岛尼罗水位计|The Roda Nilometer|测量水位、决定税收。|It measured the flood, on which taxes depended.
+868||tulun|0|Cairo|图伦王朝建立|The Tulunids begin|伊本·图伦掌握埃及实权。|Ibn Tulun took control.
+879||tulun|3|Cairo|伊本·图伦清真寺|Mosque of Ibn Tulun|开罗现存最古老、保持原貌的大清真寺之一。|One of Cairo's oldest great mosques still in its original form.
+905||tulun|1|Fustat|阿拔斯收复埃及|The Abbasids return|图伦王朝终结。|The Tulunid house ended.
+969||fatimid|0|Cairo|法蒂玛征服与开罗建城|Fatimid conquest and founding of Cairo|将军昭海尔建新城“胜利之城”。|General Jawhar laid out al-Qahira, the Victorious.
+972||fatimid|3|Cairo|爱资哈尔清真寺启用|al-Azhar opens|后来成为伊斯兰世界著名学府。|It became one of the Islamic world's great seats of learning.
+1009||fatimid|2|Jerusalem|圣墓教堂被毁|The Holy Sepulchre destroyed|哈基姆下令拆毁，后允许重建。|Al-Hakim ordered it pulled down; rebuilding was later allowed.
+1021||fatimid|4|Cairo|海什木与《光学书》|Ibn al-Haytham's Book of Optics|这位学者长期在开罗工作，奠定实验光学。|Working in Cairo, he laid foundations of experimental optics.
+1065|1072|fatimid|5||大饥荒|The great famine|尼罗河连年低水位加内乱。|Years of low floods and civil strife.
+1168||fatimid|1|Fustat|福斯塔特大火|Fustat set on fire|为阻止十字军占领而焚城。|The old city was burned to keep the crusaders out.
+1171||ayyubid|0|Cairo|萨拉丁结束法蒂玛王朝|Saladin ends the Fatimids|恢复逊尼派与对阿拔斯哈里发的承认。|Sunni rule and the Abbasid caliph's name returned.
+1176||ayyubid|3|Cairo|开罗城堡动工|The Citadel begun|此后约七百年是权力中心。|Seat of power for some seven centuries.
+1187||ayyubid|1|Jerusalem|哈丁大捷与收复耶路撒冷|Hattin and Jerusalem|萨拉丁击败十字军。|Saladin defeated the crusaders.
+1219|1221|ayyubid|1|Damietta|第五次十字军|The Fifth Crusade|占领杜姆亚特后在尼罗河泛滥中溃败。|They took Damietta, then were trapped by the flood.
+1249|1250|ayyubid|1|Mansoura|路易九世被俘|Louis IX captured|第七次十字军在曼苏拉溃败。|The Seventh Crusade collapsed at Mansoura.
+1250||bahri|0|Cairo|马穆鲁克掌权|The Mamluks take over|舍哲尔·杜尔与艾伊贝克先后为君。|Shajar al-Durr, then Aybak, held the throne.
+1260||bahri|1|Ain Jalut|艾因扎鲁特战役|Battle of Ain Jalut|击败蒙古军，阻止其西进非洲。|The Mongols were beaten and kept out of Africa.
+1261||bahri|2|Cairo|开罗设立阿拔斯哈里发|A caliph in Cairo|蒙古灭巴格达后，拜伯尔斯扶立傀儡哈里发。|After Baghdad fell, Baybars installed a figurehead caliph.
+1291||bahri|1|Acre|攻下阿卡|Fall of Acre|十字军在黎凡特的最后大据点失守。|The last great crusader stronghold fell.
+1347||bahri|5|Alexandria|黑死病|The Black Death|人口大减，农业和税收受重创。|Huge loss of life hit farming and revenue.
+1382||burji|0|Cairo|布尔吉系掌权|The Burji line begins|巴尔库克登位。|Barquq took the throne.
+1426||burji|1||征服塞浦路斯|Cyprus taken|塞浦路斯国王成为附庸。|Its king became a vassal.
+1477||burji|1|Alexandria|盖贝依城堡|Qaitbay Citadel|建在法罗斯灯塔旧址上。|Built on the site of the old lighthouse.
+1509||burji|1||第乌海战失利|Defeat at Diu|马穆鲁克舰队在印度洋败于葡萄牙。|The Mamluk fleet lost to the Portuguese off India.
+1516||burji|1|Marj Dabiq|达比克草原之战|Battle of Marj Dabiq|奥斯曼火器击败马穆鲁克。|Ottoman firearms beat the Mamluks.
+1517||ottoman|1|Cairo|奥斯曼征服埃及|The Ottoman conquest|图曼贝二世被绞死于祖韦拉门。|Tuman Bay II was hanged at Bab Zuweila.
+1525||ottoman|0||《埃及法典》|The Law Book of Egypt|确立奥斯曼在埃及的行政制度。|It set out Ottoman administration.
+1650||ottoman|5|Cairo|也门咖啡转口兴盛|The coffee trade|开罗商人经营红海咖啡贸易致富。|Cairo merchants grew rich on Red Sea coffee.
+1768||ottoman|0||阿里贝伊自立|Ali Bey breaks away|一度控制希贾兹和叙利亚部分地区。|He briefly held the Hijaz and parts of Syria.
+1798||french|1|Giza|金字塔战役|Battle of the Pyramids|拿破仑击败马穆鲁克军队。|Napoleon routed the Mamluks.
+1798||french|1|Aboukir|尼罗河口海战|Battle of the Nile|纳尔逊摧毁法国舰队。|Nelson destroyed the French fleet.
+1799||french|3|Rosetta|发现罗塞塔石碑|The Rosetta Stone found|法军士兵在拉希德附近发现。|Found by French soldiers near Rashid.
+1801||french|1||法军撤离|The French leave|英奥联军迫使其投降。|British and Ottoman forces forced a surrender.
+1805||ali|0|Cairo|穆罕默德·阿里任总督|Muhammad Ali takes power|开罗民众与学者支持他，苏丹承认。|Backed by Cairo's leaders, he was confirmed by the sultan.
+1811||ali|1|Cairo|城堡大屠杀|The Citadel massacre|诱杀马穆鲁克首领。|The Mamluk chiefs were lured and killed.
+1820||ali|1||征服苏丹|Conquest of Sudan|1823年前后建喀土穆。|Khartoum was founded soon after.
+1821||ali|5||长绒棉推广|Long-staple cotton|棉花成为经济支柱。|Cotton became the backbone of the economy.
+1822||ali|3||商博良破译圣书体|Champollion reads hieroglyphs|借助罗塞塔石碑等文本，在巴黎取得突破。|The breakthrough came in Paris, using the Rosetta texts.
+1839||ali|1||与奥斯曼决战获胜|Victory over the Ottomans|次年列强干预，迫使他放弃叙利亚，换得总督世袭。|The powers forced him out of Syria in exchange for hereditary rule.
+1854||ali|4||开罗—亚历山大铁路|The first railway|非洲与中东最早的铁路之一。|One of the first railways in Africa and the Middle East.
+1869||ali|5|Suez|苏伊士运河通航|The Suez Canal opens|连接地中海与红海。|It joined the Mediterranean and the Red Sea.
+1875||ali|5|Suez|出售运河股份|Canal shares sold|伊斯梅尔把股份卖给英国政府。|Ismail sold Egypt's shares to Britain.
+1881|1882|ali|0|Cairo|阿拉比运动|The Urabi movement|军官要求立宪、反对外国控制。|Officers demanded constitutional rule and less foreign control.
+1882||british|1|Alexandria|英国占领埃及|Britain occupies Egypt|炮击亚历山大，泰勒凯比尔一战击败阿拉比。|Alexandria was shelled and Urabi beaten at Tel el-Kebir.
+1899||british|0||英埃共管苏丹|Anglo-Egyptian Sudan|名义共管，英国主导。|Shared in name, run by Britain.
+1902||british|4|Aswan|阿斯旺低坝|The first Aswan dam|扩大常年灌溉。|It widened year-round irrigation.
+1908||british|3|Cairo|开罗大学创办|Cairo University founded|现代世俗高等教育。|Modern higher learning.
+1914||british|0||英国宣布保护国|A British protectorate|脱离奥斯曼名义主权。|The Ottoman link was cut.
+1919||british|0|Cairo|1919年革命|The 1919 revolution|扎格卢勒被流放引发全国抗议，妇女上街。|Zaghloul's exile set off national protests, women among them.
+1922||kingdom|0||埃及名义独立|Independence declared|英国保留运河、国防等权利。|Britain kept the canal, defence and other rights.
+1922||kingdom|3|Thebes|图坦卡蒙墓发现|Tutankhamun's tomb found|霍华德·卡特打开几乎完整的王陵。|Howard Carter opened a nearly intact royal tomb.
+1923||kingdom|0|Cairo|1923年宪法|The 1923 constitution|建立议会君主制。|A parliamentary monarchy.
+1928||kingdom|2|Suez|穆斯林兄弟会成立|The Muslim Brotherhood founded|哈桑·班纳在伊斯梅利亚创立。|Founded by Hassan al-Banna in Ismailia.
+1936||kingdom|6||英埃条约|The Anglo-Egyptian Treaty|英军集中于运河区。|British troops were to stay in the Canal Zone.
+1942||kingdom|1|El Alamein|阿拉曼战役|El Alamein|盟军阻止轴心国进入埃及。|The Allies stopped the Axis advance.
+1945||kingdom|6|Cairo|阿拉伯联盟成立|The Arab League founded|总部设在开罗。|Its headquarters are in Cairo.
+1948||kingdom|1||第一次中东战争|The 1948 war|埃军失利，军官不满加剧。|Defeat deepened officers' anger.
+1952||kingdom|0|Cairo|七月革命|The July 1952 revolution|自由军官组织掌权，法鲁克退位。|The Free Officers took power and Farouk left.
+1952||kingdom|5||土地改革法|Land reform|限制个人土地持有，分配给农民。|Holdings were capped and land shared out.
+1953||nasser|0|Cairo|宣布共和国|The Republic declared|废除君主制。|The monarchy was abolished.
+1956||nasser|5|Suez|苏伊士运河国有化|Canal nationalised|引发英、法、以色列出兵，后在美苏压力下撤走。|Britain, France and Israel attacked, then withdrew under US and Soviet pressure.
+1958||nasser|0||阿拉伯联合共和国|The United Arab Republic|与叙利亚合并，1961年解体。|A union with Syria that ended in 1961.
+1960||nasser|4|Aswan|阿斯旺高坝开工|Work on the High Dam|1970年建成，控制洪水并发电。|Finished in 1970, it tamed the flood and made power.
+1964||nasser|3|Abu Simbel|阿布辛贝搬迁工程|Moving Abu Simbel|国际合作把神庙整体抬高迁移。|An international effort lifted the temples above the new lake.
+1967||nasser|1|Sinai|六日战争|The Six-Day War|西奈被以色列占领，运河关闭。|Israel took Sinai and the canal closed.
+1973||sadat|1|Suez|十月战争|The October War|埃军渡过运河。|Egyptian forces crossed the canal.
+1974||sadat|5||经济开放政策|The open-door policy|鼓励外资和私营经济。|Foreign and private investment encouraged.
+1975||sadat|5|Suez|运河重开|The canal reopens|关闭八年后恢复通航。|Open again after eight years.
+1977||sadat|5|Cairo|面包暴动|The bread riots|削减补贴引发抗议，政府撤回决定。|Cuts to subsidies were reversed after unrest.
+1977||sadat|6|Jerusalem|萨达特访问耶路撒冷|Sadat goes to Jerusalem|阿拉伯领导人首次正式访问以色列。|The first Arab leader to visit Israel officially.
+1979||sadat|6||埃以和约|Peace treaty with Israel|西奈分阶段归还。|Sinai was returned in stages.
+1981||sadat|0|Cairo|萨达特遇刺|Sadat assassinated|阅兵式上被极端分子枪杀。|Shot by militants at a military parade.
+1988||mubarak|3|Cairo|马哈福兹获诺贝尔文学奖|Mahfouz wins the Nobel Prize|首位获此奖的阿拉伯语作家。|The first Arabic-language writer to win it.
+1989||mubarak|6|Cairo|重返阿拉伯联盟|Back in the Arab League|停权十年后恢复。|Ten years of suspension ended.
+1997||mubarak|1|Thebes|卢克索袭击事件|The Luxor attack|武装分子杀害数十名游客，旅游业重创。|Gunmen killed dozens of tourists.
+2002||mubarak|3|Alexandria|亚历山大新图书馆|The new Library of Alexandria|纪念古代图书馆。|A modern tribute to the ancient one.
+2011||revolt|0|Cairo|一月二十五日革命|The January 25 revolution|解放广场抗议，2月11日穆巴拉克下台。|Protests in Tahrir Square; Mubarak stepped down on 11 February.
+2012||revolt|0|Cairo|穆尔西当选|Morsi elected|首次自由竞争的总统选举。|The first freely contested presidential vote.
+2013||revolt|0|Cairo|军方罢黜穆尔西|Morsi removed|大规模抗议后军方接管。|The army stepped in after mass protests.
+2013||revolt|1|Cairo|拉比亚广场清场|The Rabaa clearing|安全部队清场造成数百人以上死亡。|Security forces cleared protest camps; hundreds were killed.
+2014||sisi|0|Cairo|塞西就任总统|Sisi becomes president|前国防部长当选。|The former defence minister was elected.
+2015||sisi|5|Suez|新苏伊士运河|The New Suez Canal|开挖新航道、拓宽原河段。|A parallel channel and deepening of the old one.
+2015||sisi|4|Cairo|新行政首都公布|A new capital announced|在开罗以东沙漠建设。|A new city in the desert east of Cairo.
+2016||sisi|5||埃镑自由浮动与IMF贷款|The pound floated|货币大幅贬值，通胀上升。|The currency fell sharply and prices rose.
+2019||sisi|0|Cairo|修宪延长总统任期|Constitution amended|任期改为六年，现任可延至2030年。|Terms became six years and the president could stay to 2030.
+2021||sisi|5|Suez|长赐号堵塞运河|The Ever Given blocks the canal|堵塞六天，震动全球航运。|Six days of blockage shook world shipping.
+2021||sisi|3|Cairo|法老木乃伊大游行|The Pharaohs' Golden Parade|22具王室木乃伊迁至新博物馆。|Twenty-two royal mummies moved to a new museum.
+2022||sisi|6|Sharm el-Sheikh|联合国气候大会COP27|COP27 climate summit|决定设立损失与损害基金。|It agreed a fund for loss and damage.
+2023||sisi|6||加沙战争与人道通道|The Gaza war|拉法口岸成为援助要道，红海航运危机使运河收入锐减。|Rafah became an aid route, and Red Sea attacks cut canal income.
+2024||sisi|5|Ras El Hekma|拉斯希克马投资协议|The Ras El Hekma deal|阿联酋350亿美元投资，缓解外汇危机。|A 35 billion dollar UAE investment eased the currency crisis.
+2024||sisi|5||埃镑再度大幅贬值|Another devaluation|3月放开汇率，并扩大IMF贷款。|The rate was freed in March and the IMF loan enlarged.
+2025||sisi|6||埃塞俄比亚复兴大坝启用之争|The Ethiopian dam dispute|大坝9月举行落成典礼，埃及担心尼罗河水量并表示反对。|Ethiopia inaugurated its dam in September; Egypt, fearing for Nile water, objected.
+2025||sisi|6|Sharm el-Sheikh|沙姆沙伊赫加沙和平峰会|The Gaza summit|10月多国领导人出席，签署停火相关文件。|World leaders met in October around the ceasefire.
+2025||sisi|3|Giza|大埃及博物馆开馆|The Grand Egyptian Museum opens|11月1日开馆，图坦卡蒙全部随葬品首次集中展出。|Opened on 1 November, showing all of Tutankhamun's treasures together.
+2025||sisi|4|El Dabaa|达巴核电站安装反应堆压力容器|El Dabaa nuclear plant|俄罗斯承建的首座核电站取得进展。|A milestone for Egypt's first nuclear plant, built with Russia.
+2026||sisi|0|Cairo|新议会与内阁改组|New parliament and cabinet|1月希沙姆·巴达维当选议长；2月内阁改组，马德布利留任总理。|Hisham Badawi became speaker in January; a February reshuffle kept Madbouly as prime minister.
+2026||sisi|5||燃料涨价与面包限价|Fuel rise and bread cap|3月伊朗战争期间燃料价格上调约30%，政府限定面包价格。|In March, during the Iran war, fuel rose about 30% and bread prices were capped.
+2026||sisi|3||世界杯首次进入16强|A first World Cup knockout run|埃及国家队7月以2比3负于阿根廷出局。|The team went out 3–2 to Argentina in July, its best run yet.
+2026||sisi|0|Cairo|塞西称任期到2030年为止|Sisi says he ends in 2030|10月表示总统任期将在2030年结束。|In October he said his presidency will end in 2030.

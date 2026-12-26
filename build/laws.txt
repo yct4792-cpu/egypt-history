@@ -1,0 +1,38 @@
+-3000|两冠与“两地之主”王权|Kingship of the Two Lands|0|early|国王兼任上下埃及之主，是行政与宗教中心。|The king ruled both lands as head of state and religion.
+-2900|玛阿特（秩序与公正）|Maat, order and justice|2|early|国王与法官须维护玛阿特，这是埃及的根本准则。|King and judges had to uphold Maat, the basic principle of right order.
+-2350|金字塔铭文与王室祭仪|Royal funerary rites|2|d5|规定国王死后升天的仪式文本。|Texts setting out the king's passage to the sky.
+-2250|神庙免税敕令|Temple exemption decrees|1|d6|国王颁令免除神庙人员劳役，反映中央让利。|Royal decrees freed temple staff from labour duty.
+-1960|《阿蒙涅姆赫特教谕》|Teaching of Amenemhat|0|d12|以先王口吻告诫继承人提防身边人。|A dead king warns his heir to trust no one.
+-1450|维齐尔职责文书|Duties of the Vizier|3|d18|记载首席大臣处理诉讼、土地和税收的程序。|How the chief minister was to handle suits, land and taxes.
+-1346|阿吞独尊|Aten decrees|2|d18|抹去阿蒙之名，资源转给阿吞。|Amun's name was erased and wealth moved to the Aten.
+-1315|霍伦海布大法令|The Great Edict of Horemheb|3|d18|惩治官吏勒索与受贿。|Punished officials who extorted and took bribes.
+-1259|赫梯和约|Hittite peace treaty|6|d19|互不侵犯、引渡逃亡者。|Non-aggression and return of fugitives.
+-715|博克霍利斯立法|Laws of Bakenranef|3|d22|古典作家称他整顿契约与债务规则。|Classical writers credit him with rules on contracts and debt.
+-515|大流士汇编埃及法律|Darius has Egyptian law collected|3|d27|命人收集旧法，以埃及文和阿拉米文记录。|Old laws gathered in Egyptian and Aramaic.
+-196|孟斐斯祭司法令|The Memphis Decree|1|ptol|即罗塞塔石碑内容：减免神庙负担。|The Rosetta text: relief for temples.
+-118|托勒密大赦令|Ptolemaic amnesty decrees|3|ptol|内战后宣布赦免与减税。|Pardons and tax relief after civil war.
+212|安东尼努斯敕令|Antonine Constitution|3|roman|帝国自由民普遍获得罗马公民权。|Citizenship for free people of the empire.
+313|米兰敕令|Edict of Milan|2|roman|基督教获得合法地位。|Christianity became legal.
+392|禁止异教祭祀|Ban on pagan worship|2|roman|神庙祭祀被禁止。|Temple sacrifice was outlawed.
+641|征服条约与人头税|Treaty of surrender and the jizya|4|caliph|非穆斯林缴人头税，保有信仰与教堂。|Non-Muslims paid a poll tax and kept their faith and churches.
+706|官方语言改为阿拉伯语|Arabic made official|5|caliph|行政文书改用阿拉伯语。|Government records switched to Arabic.
+1005|哈基姆“知识之家”与禁令|Al-Hakim's House of Knowledge and bans|5|fatimid|设学术机构，同时颁布多项严苛禁令。|A house of learning, alongside harsh prohibitions.
+1265|四大教法学派首席法官|Four chief judges|3|bahri|拜伯尔斯为逊尼派四学派各设大法官。|Baybars appointed a chief judge for each Sunni school.
+1315|纳西尔土地重测|The al-Nasiri land survey|4|bahri|重新丈量土地分配军事封地。|Land was surveyed and military grants reallotted.
+1525|《埃及法典》|Kanunname of Egypt|0|ottoman|规定总督、军团与税收制度。|Rules for governor, regiments and taxes.
+1813|取消包税制、国家专营|End of tax farming|4|ali|国家控制土地与作物贸易。|The state took control of land and crops.
+1858|赛义德土地法|Sa'id's land law|4|ali|农民获得更多土地使用与继承权。|Farmers gained rights to hold and inherit land.
+1875|混合法院|Mixed Courts|3|ali|处理涉外案件，1949年撤销。|Courts for cases involving foreigners, ended in 1949.
+1923|1923年宪法|Constitution of 1923|0|kingdom|议会君主制。|Parliamentary monarchy.
+1936|《英埃条约》|Anglo-Egyptian Treaty|6|kingdom|限定英军驻扎范围。|Limited where British troops could stay.
+1949|新民法典|The 1948 Civil Code in force|3|kingdom|桑胡里主持起草，影响多个阿拉伯国家。|Drafted by al-Sanhuri and copied widely in Arab states.
+1952|土地改革法|Agrarian Reform Law|4|kingdom|限制个人持地并分配土地。|Capped holdings and shared out land.
+1956|妇女选举权宪法|Women gain the vote|0|nasser|新宪法赋予妇女投票权。|The new constitution gave women the vote.
+1961|国有化法令与爱资哈尔改组|Nationalisations and al-Azhar reform|4|nasser|大企业国有化；爱资哈尔增设现代学科。|Big firms nationalised; al-Azhar added modern faculties.
+1971|永久宪法|The 1971 constitution|0|sadat|使用四十年。|Lasted four decades.
+1974|开放政策投资法|Investment law of the open door|4|sadat|吸引外资。|Invited foreign capital.
+1979|埃以和约|Egypt–Israel Peace Treaty|6|sadat|归还西奈，建立外交关系。|Sinai returned and relations set up.
+1981|紧急状态法实施|Emergency law in force|3|mubarak|持续至2012年。|Stayed in force until 2012.
+2012|2012年宪法|The 2012 constitution|0|revolt|一年多后被中止。|Suspended after little more than a year.
+2014|2014年宪法|The 2014 constitution|0|sisi|现行宪法。|The current constitution.
+2019|宪法修正案|2019 amendments|0|sisi|总统任期六年，恢复参议院。|Six-year terms and a revived Senate.

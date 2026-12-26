@@ -1,0 +1,49 @@
+凯麦特|Kemet|黑土地：埃及的尼罗河谷|Egypt's Nile Valley (the Black Land)|31.6|27.5|early,d4|古埃及人称自己的国家为“黑土地”，与周围沙漠的“红土地”相对。|Egyptians called their land the Black Land, against the Red Land of the desert.
+伊涅布-赫杰|Inebu-hedj (Memphis)|米特·拉希纳（开罗以南）|Mit Rahina, south of Cairo|31.25|29.85|early,d4,d6|“白墙”之城，古王国首都。|The White Walls, capital of the Old Kingdom.
+瓦塞特|Waset (Thebes)|卢克索|Luxor|32.64|25.70|d11,d18,d19,d25|阿蒙神的城市，中王国与新王国中心。|City of Amun, centre of the Middle and New Kingdoms.
+伊乌努|Iunu (Heliopolis)|开罗东北马塔里亚区|Matariya, north-east Cairo|31.31|30.13|d5,d12|太阳神崇拜中心。|Centre of sun worship.
+阿布朱|Abdju (Abydos)|索哈杰省阿拉巴特村|Araba el-Madfuna, Sohag|31.92|26.18|early,naqada,d19|早期王陵与奥西里斯圣地。|Early royal tombs and the shrine of Osiris.
+涅亨|Nekhen (Hierakonpolis)|阿斯旺省北部库姆艾哈迈尔|Kom el-Ahmar|32.78|25.10|naqada,early|前王朝重镇。|A great predynastic town.
+赫门努|Khemenu (Hermopolis)|明亚省艾什穆南|El Ashmunein, Minya|30.80|27.78|fip,d22|智慧神托特的城市。|City of Thoth.
+涅尼苏|Herakleopolis|贝尼苏韦夫省伊赫纳西亚|Ihnasya, Beni Suef|30.93|29.09|fip|第一中间期北方都城。|Northern capital of the First Intermediate Period.
+伊塔威|Itj-tawy|利什特附近|Near el-Lisht|31.22|29.57|d12,d13|中王国新都，遗址尚未确认。|Middle Kingdom capital whose site is not yet found.
+舍迪特|Shedet (Crocodilopolis)|法尤姆城|Faiyum city|30.84|29.31|d12,ptol|鳄鱼神索贝克的城市。|City of the crocodile god Sobek.
+胡特瓦瑞特|Hutwaret (Avaris)|东部省达巴丘|Tell el-Dab'a|31.82|30.79|hyksos,d13|喜克索斯都城。|The Hyksos capital.
+阿赫塔吞|Akhetaten|阿玛尔纳（明亚省）|Amarna, Minya|30.90|27.66|d18|阿赫那吞的新都。|Akhenaten's new city.
+培尔-拉美西斯|Pi-Ramesses|东部省坎提尔|Qantir, Sharqia|31.83|30.80|d19,d20|拉美西斯时代的都城。|Ramesside capital.
+贾涅特|Djanet (Tanis)|桑哈贾尔|San el-Hagar|31.88|30.98|d21,d22|第三中间期都城。|Capital of the Third Intermediate Period.
+扎乌|Zau (Sais)|哈贾尔村（西部省）|Sa el-Hagar, Gharbia|30.77|30.96|d26,d22|第二十六王朝都城。|Capital of the 26th Dynasty.
+佩尔-巴斯特|Per-Bastet (Bubastis)|扎加齐格附近|Tell Basta, Zagazig|31.51|30.57|d22|猫女神之城。|City of the cat goddess.
+纳帕塔|Napata|苏丹卡里马|Karima, Sudan|31.83|18.53|d25,d18|库施王国宗教中心。|Religious centre of Kush.
+迈罗埃|Meroe|苏丹尚迪附近|Near Shendi, Sudan|33.75|16.94|ptol,roman|库施后期都城，金字塔群。|Later Kushite capital with many pyramids.
+瓦瓦特|Wawat|埃及南部与苏丹北部（下努比亚）|Lower Nubia|32.0|22.6|d12,d18|黄金产地。|A source of gold.
+蓬特|Punt|大约在红海南部两岸（位置有争议）|Southern Red Sea coasts (disputed)|38.5|16.0|d5,d18|乳香、没药之地。|Land of incense and myrrh.
+比亚乌|Biau (Sinai mines)|西奈半岛西南|South-west Sinai|33.45|28.90|d4,d12|绿松石与铜矿区。|Turquoise and copper mines.
+雷切努|Retjenu|叙利亚与黎巴嫩一带|Syria and Lebanon|36.0|33.8|d18,d19|古埃及对黎凡特的称呼。|Egyptian name for the Levant.
+米坦尼|Naharin (Mitanni)|叙利亚东北部|North-east Syria|40.5|36.7|d18|新王国的对手与盟友。|Rival and later ally.
+哈梯|Hatti|土耳其中部与南部|Central and southern Turkey|36.0|37.3|d18,d19|赫梯帝国。|The Hittite Empire.
+库普尼|Kepen (Byblos)|黎巴嫩朱拜勒|Jbeil, Lebanon|35.65|34.12|d4,d12|雪松贸易港口。|Port of the cedar trade.
+拉科提斯|Rhakotis (Alexandria)|亚历山大|Alexandria|29.92|31.20|alex,ptol,roman,byz|亚历山大里亚建城前的小渔村。|The village where Alexandria was built.
+法罗斯|Pharos|亚历山大盖贝依城堡所在|Site of the Qaitbay Citadel|29.89|31.21|ptol,burji|古代大灯塔所在小岛。|Island of the ancient lighthouse.
+瑙克拉提斯|Naukratis|布海拉省吉伊夫丘|Kom Ge'if, Beheira|30.59|30.90|d26,ptol|希腊商人城市。|A Greek trading town.
+托勒迈斯|Ptolemais Hermiou|索哈杰省曼沙亚|El-Mansha, Sohag|31.80|26.48|ptol|上埃及的希腊城市。|Greek city of Upper Egypt.
+奥克西林库斯|Oxyrhynchus|明亚省贝赫纳萨|El-Bahnasa, Minya|30.66|28.53|roman,byz|大量莎草纸出土地。|Famous for its papyri.
+安提诺波利斯|Antinoopolis|明亚省谢赫伊巴达|Sheikh Ibada, Minya|30.88|27.81|roman|哈德良纪念安提诺乌斯所建。|Founded by Hadrian for Antinous.
+巴比伦堡|Babylon Fortress|开罗老城（科普特区）|Old Cairo|31.23|30.01|roman,byz,caliph|罗马要塞。|A Roman fort.
+昔兰尼|Cyrene|利比亚东部沙哈特|Shahhat, Libya|21.86|32.82|ptol|托勒密王朝属地。|A Ptolemaic possession.
+菲莱|Pilak (Philae)|阿斯旺阿吉勒基亚岛|Agilkia Island, Aswan|32.88|24.01|ptol,roman|伊西斯神庙，建高坝时整体迁移。|Temple of Isis, moved when the High Dam was built.
+斯韦尼特|Syene|阿斯旺|Aswan|32.90|24.09|ptol,roman|花岗岩产地与南部边城。|Granite quarries and frontier town.
+福斯塔特|al-Fustat|开罗老城南部|Old Cairo|31.23|30.00|caliph,tulun,ikhshid|阿拉伯埃及第一个首府。|First capital of Arab Egypt.
+卡塔伊|al-Qata'i|开罗赛义达·宰奈卜一带|Around the Ibn Tulun Mosque|31.25|30.03|tulun|图伦王朝新城。|The Tulunid quarter.
+卡希拉|al-Qahira|开罗伊斯兰老城|Islamic Cairo|31.26|30.05|fatimid,ayyubid,bahri,burji,ottoman|法蒂玛建的“胜利之城”。|The Victorious city of the Fatimids.
+艾扎布|Aydhab|哈拉伊卜附近红海港|Red Sea port near Halaib|36.49|22.33|fatimid,bahri|香料与朝觐港口，后废弃。|Spice and pilgrim port, later abandoned.
+库斯|Qus|基纳省库斯|Qus, Qena|32.76|25.92|fatimid,bahri|上埃及商业重镇。|Trading centre of Upper Egypt.
+古勒祖姆|Qulzum|苏伊士|Suez|32.55|29.97|caliph,fatimid|红海港口。|A Red Sea port.
+拉希德|Rosetta (Rashid)|拉希德市|Rashid, Beheira|30.42|31.40|french,ottoman|罗塞塔石碑发现地。|Where the Rosetta Stone was found.
+米斯尔|Misr|埃及／开罗|Egypt, also Cairo|31.6|29.0|caliph,ottoman|阿拉伯语对埃及的称呼。|The Arabic name for Egypt.
+伊斯梅利亚|Timsah (Ismailia)|伊斯梅利亚|Ismailia|32.27|30.59|ali,kingdom|因运河而建的城市。|A city born with the canal.
+塞得港|Port Said|塞得港|Port Said|32.30|31.26|ali,nasser|运河北口。|North end of the canal.
+喀土穆|Khartoum|苏丹首都|Capital of Sudan|32.53|15.60|ali,british|1820年代建城。|Founded in the 1820s.
+阿拉曼|El Alamein|北海岸阿拉曼|El Alamein|28.95|30.83|kingdom,sisi|二战战场，今建新城。|Wartime battlefield, now a new city.
+纳赛尔湖|Lake Nasser|阿斯旺高坝水库|High Dam reservoir|32.3|22.9|nasser|淹没了许多努比亚村庄。|It flooded many Nubian villages.
+新行政首都|New Administrative Capital|开罗以东沙漠|Desert east of Cairo|31.75|30.02|sisi|政府机关新址。|New seat of government.

@@ -1,0 +1,84 @@
+伊姆霍特普|Imhotep|-2680|-2610|2|d3|阶梯金字塔设计者，后世奉为医学与智慧之神。|Designer of the Step Pyramid, later worshipped as a god of medicine and wisdom.
+普塔霍特普|Ptahhotep|||0|d5|传世《教谕》的托名作者，讲谦逊与为人之道。|Named author of a famous book of advice on modesty and conduct.
+哈尔胡夫|Harkhuf||-2250|7|d6|深入努比亚的远征首领，带回“跳舞的矮人”。|Expedition leader into Nubia who brought the young Pepi II a dancing pygmy.
+海米欧努|Hemiunu||-2560|2|d4|据认为是胡夫大金字塔的总工程师。|Thought to be the architect of the Great Pyramid.
+森穆特|Senenmut||-1460|2|d18|哈特谢普苏特的重臣与建筑师。|Hatshepsut's chief steward and builder.
+奈菲尔提蒂|Nefertiti|-1370|-1330|6|d18|阿赫那吞的王后，彩色胸像闻名世界。|Akhenaten's queen, known from her painted bust.
+提耶王后|Queen Tiye|-1398|-1338|6|d18|阿蒙霍特普三世的王后，参与外交。|Amenhotep III's influential queen.
+哈普之子阿蒙霍特普|Amenhotep son of Hapu|-1430|-1350|2|d18|建筑官员与贤者，后世神化。|Official and sage, later deified.
+奈菲尔塔丽|Nefertari||-1255|6|d19|拉美西斯二世的王后，墓室壁画极美。|Ramesses II's queen, with a superbly painted tomb.
+哈姆瓦塞特|Khaemwaset|-1281|-1225|0|d19|拉美西斯二世之子，修复古迹，被称为最早的“考古学家”。|A son of Ramesses II who restored old monuments.
+辛努赫|Sinuhe|||3|d12|《辛努赫的故事》主人公（文学人物）。|Hero of the Tale of Sinuhe, a literary figure.
+曼涅托|Manetho|||1|ptol|祭司史家，用希腊文写埃及史，王朝分期沿用至今。|Priest who wrote Egypt's history in Greek; his dynasty numbers are still used.
+欧几里得|Euclid|||1|ptol|在亚历山大里亚著《几何原本》。|Wrote the Elements in Alexandria.
+埃拉托色尼|Eratosthenes|-276|-194|1|ptol|图书馆长，测算地球周长。|Head librarian who measured the Earth.
+卡利马科斯|Callimachus|-310|-240|3|ptol|诗人，为图书馆编目。|Poet who catalogued the Library.
+希罗菲卢斯|Herophilos|-335|-280|1|ptol|在亚历山大里亚做人体解剖研究。|Pioneer of human anatomy in Alexandria.
+希罗|Hero of Alexandria|10|70|1|roman|发明蒸汽转球等装置。|Inventor of an early steam device.
+托勒密|Claudius Ptolemy|100|170|1|roman|天文学家、地理学家。|Astronomer and geographer.
+普罗提诺|Plotinus|204|270|0|roman|生于埃及的新柏拉图主义哲学家。|Egyptian-born founder of Neoplatonism.
+俄利根|Origen|185|253|0|roman|亚历山大里亚神学家、释经学者。|Alexandrian theologian and biblical scholar.
+圣安东尼|Anthony the Great|251|356|0|roman|沙漠隐修之父。|Father of desert monasticism.
+帕科米乌|Pachomius|292|348|0|roman|创立集体修道院制度。|Founded communal monasteries.
+亚他那修|Athanasius of Alexandria|296|373|0|roman|亚历山大里亚主教，尼西亚信经的捍卫者。|Bishop who defended the Nicene creed.
+西里尔|Cyril of Alexandria|376|444|0|byz|主教、神学家。|Bishop and theologian.
+希帕提娅|Hypatia|360|415|1|byz|数学家、哲学家。|Mathematician and philosopher.
+圣凯瑟琳|Catherine of Alexandria|||0|roman|基督教传说中的殉道学者。|A learned martyr of Christian tradition.
+祖农|Dhul-Nun al-Misri|796|859|0|caliph|苏非派早期大师。|Early Sufi master.
+沙斐仪|al-Shafi'i|767|820|0|caliph|沙斐仪教法学派创立者，卒于埃及。|Founder of the Shafi'i school of law, who died in Egypt.
+赛义达·纳菲莎|Sayyida Nafisa|762|824|0|caliph|先知后裔女学者，开罗有其圣陵。|A learned descendant of the Prophet, honoured in Cairo.
+伊本·阿卜杜勒-哈卡姆|Ibn Abd al-Hakam|803|871|1|caliph|最早的埃及征服史作者之一。|One of the first historians of the conquest of Egypt.
+昭海尔|Jawhar al-Siqilli||992|6|fatimid|法蒂玛将军，开罗奠基者。|The Fatimid general who founded Cairo.
+海什木|Ibn al-Haytham|965|1040|1|fatimid|《光学书》作者。|Author of the Book of Optics.
+伊本·尤努斯|Ibn Yunus|950|1009|1|fatimid|天文学家。|Astronomer.
+西特·穆尔克|Sitt al-Mulk|970|1023|7|fatimid|哈基姆之姐，掌政的女性。|Al-Hakim's sister, who governed after him.
+迈蒙尼德|Maimonides|1138|1204|0|ayyubid|犹太哲学家、医生，在开罗行医著书。|Jewish philosopher and doctor who worked in Cairo.
+蒲绥里|al-Busiri|1212|1294|3|bahri|《斗篷颂》作者。|Poet of the Mantle Ode.
+艾哈迈德·白代维|Ahmad al-Badawi|1200|1276|0|bahri|坦塔的苏非圣人。|Sufi saint of Tanta.
+伊本·纳菲斯|Ibn al-Nafis|1213|1288|1|bahri|医生，描述肺循环。|Doctor who described the blood's passage through the lungs.
+伊本·曼祖尔|Ibn Manzur|1233|1312|3|bahri|编纂大型阿拉伯语词典《阿拉伯人之舌》。|Compiler of the great dictionary Lisan al-Arab.
+努韦里|al-Nuwayri|1279|1333|3|bahri|百科全书作者。|Encyclopaedist.
+伊本·赫勒敦|Ibn Khaldun|1332|1406|1|burji|历史哲学家，晚年在开罗任法官。|Historian and thinker who served as judge in Cairo.
+麦格里齐|al-Maqrizi|1364|1442|3|burji|记录开罗街区与历史。|Historian of Cairo's streets and past.
+苏尤蒂|al-Suyuti|1445|1505|0|burji|著述极丰的学者。|An extraordinarily prolific scholar.
+伊本·伊亚斯|Ibn Iyas|1448|1524|3|burji|亲历奥斯曼征服的史家。|Chronicler who saw the Ottoman conquest.
+贾巴尔提|Abd al-Rahman al-Jabarti|1753|1825|3|french|记录法国占领的史家。|Chronicler of the French occupation.
+欧麦尔·马克拉姆|Umar Makram|1750|1822|6|french|民众领袖，支持穆罕默德·阿里后被流放。|Popular leader who backed Muhammad Ali and was later exiled.
+塔赫塔维|Rifa'a al-Tahtawi|1801|1873|5|ali|留法归来，推动翻译与新教育。|Returned from Paris to lead translation and new schools.
+阿里·穆巴拉克|Ali Mubarak|1823|1893|5|ali|工程师、教育大臣，规划新开罗。|Engineer and minister who planned modern Cairo.
+艾哈迈德·阿拉比|Ahmed Urabi|1841|1911|6|ali|1881年军官运动领袖。|Leader of the 1881 officers' movement.
+穆罕默德·阿卜杜|Muhammad Abduh|1849|1905|0|british|伊斯兰改革思想家，大穆夫提。|Reformist thinker and Grand Mufti.
+卡西姆·艾敏|Qasim Amin|1863|1908|5|british|《妇女的解放》作者。|Author of The Liberation of Women.
+胡达·沙拉维|Huda Sha'arawi|1879|1947|5|kingdom|妇女运动先驱。|Pioneer of the women's movement.
+萨阿德·扎格卢勒|Saad Zaghloul|1859|1927|7|british|1919年革命领袖、华夫脱党创始人。|Leader of 1919 and founder of the Wafd.
+穆斯塔法·卡米勒|Mustafa Kamil|1874|1908|7|british|民族主义演说家。|Nationalist orator.
+哈桑·班纳|Hassan al-Banna|1906|1949|0|kingdom|穆斯林兄弟会创始人。|Founder of the Muslim Brotherhood.
+塔拉特·哈尔卜|Talaat Harb|1867|1941|5|kingdom|创办埃及银行。|Founder of Banque Misr.
+艾哈迈德·邵基|Ahmed Shawqi|1868|1932|3|kingdom|“诗王”。|Called the Prince of Poets.
+塔哈·侯赛因|Taha Hussein|1889|1973|3|kingdom|盲人文学家、教育部长。|Blind writer and education minister.
+马哈穆德·穆赫塔尔|Mahmoud Mokhtar|1891|1934|4|kingdom|现代雕塑家，《埃及的复兴》。|Sculptor of Egypt's Awakening.
+赛义德·达尔维什|Sayed Darwish|1892|1923|4|british|现代音乐之父，国歌曲调作者。|Father of modern Egyptian music; wrote the anthem's tune.
+纳吉布·马哈福兹|Naguib Mahfouz|1911|2006|3|mubarak|《开罗三部曲》，诺贝尔文学奖。|Author of the Cairo Trilogy, Nobel laureate.
+陶菲格·哈基姆|Tawfiq al-Hakim|1898|1987|3|kingdom|现代戏剧奠基人。|Founder of modern Arabic drama.
+乌姆·库勒苏姆|Umm Kulthum|1904|1975|4|nasser|阿拉伯世界最著名的女歌唱家。|The most celebrated singer of the Arab world.
+穆罕默德·阿卜杜勒·瓦哈布|Mohammed Abdel Wahab|1902|1991|4|nasser|作曲家、歌手。|Composer and singer.
+阿卜杜勒·哈利姆·哈菲兹|Abdel Halim Hafez|1929|1977|4|nasser|一代人喜爱的歌手。|Singer loved by a generation.
+优素福·夏欣|Youssef Chahine|1926|2008|4|nasser|国际知名导演。|Internationally known film director.
+奥马尔·谢里夫|Omar Sharif|1932|2015|4|nasser|出演《阿拉伯的劳伦斯》。|Star of Lawrence of Arabia.
+哈桑·法塞|Hassan Fathy|1900|1989|2|nasser|倡导泥砖乡土建筑。|Champion of mud-brick architecture for the poor.
+艾哈迈德·泽维尔|Ahmed Zewail|1946|2016|1|mubarak|飞秒化学，1999年诺贝尔化学奖。|Femtochemistry pioneer, 1999 Nobel Prize in Chemistry.
+穆罕默德·巴拉迪|Mohamed ElBaradei|1942||7|mubarak|原国际原子能机构总干事，2005年诺贝尔和平奖。|Former head of the IAEA, 2005 Nobel Peace Prize.
+布特罗斯·加利|Boutros Boutros-Ghali|1922|2016|7|mubarak|第六任联合国秘书长。|Sixth UN Secretary-General.
+马格迪·雅各布|Magdi Yacoub|1935||1|sisi|心脏外科专家，创办阿斯旺心脏中心。|Heart surgeon who founded the Aswan Heart Centre.
+扎西·哈瓦斯|Zahi Hawass|1947||1|mubarak|考古学家，曾任文物部长。|Archaeologist and former antiquities minister.
+哈立德·阿纳尼|Khaled el-Enany|1971||1|sisi|埃及学者，2025年出任联合国教科文组织总干事。|Egyptologist who became head of UNESCO in 2025.
+穆罕默德·萨拉赫|Mohamed Salah|1992||8|sisi|足球明星。|Football star.
+多丽娅·沙菲克|Doria Shafik|1908|1975|5|kingdom|争取妇女选举权的活动家。|Campaigner for women's votes.
+纳瓦勒·萨达维|Nawal El Saadawi|1931|2021|5|mubarak|医生、作家、女权主义者。|Doctor, writer and feminist.
+希罗多德|Herodotus|-484|-425|9|d27|到访埃及的希腊史家，称埃及是“尼罗河的赠礼”。|Greek historian who called Egypt the gift of the Nile.
+斯特拉波|Strabo|-64|24|9|roman|地理学家，记述亚历山大里亚。|Geographer who described Alexandria.
+伊本·白图泰|Ibn Battuta|1304|1369|9|bahri|摩洛哥旅行家，盛赞开罗。|Moroccan traveller who marvelled at Cairo.
+让-弗朗索瓦·商博良|Jean-Francois Champollion|1790|1832|9|ali|破译圣书体。|Decipherer of hieroglyphs.
+霍华德·卡特|Howard Carter|1874|1939|9|kingdom|发现图坦卡蒙墓。|Found Tutankhamun's tomb.
+奥古斯特·马里耶特|Auguste Mariette|1821|1881|9|ali|创建埃及文物机构与博物馆。|Set up the antiquities service and museum.
+费迪南·德·雷赛布|Ferdinand de Lesseps|1805|1894|9|ali|苏伊士运河工程推动者。|Promoter of the Suez Canal.
